@@ -2,8 +2,8 @@
   <img src="https://i.pinimg.com/originals/90/70/32/9070324cdfc07c68d60eed0c39e77573.gif" alt="Banner do Perfil" width="100%"/>
 </p>
 
-![Static Badge](https://img.shields.io/badge/My_LinkedIn-grey?style=flat-square&logo=comma&logoColor=black&labelColor=00f615&link=https://www.linkedin.com/in/lucas-n-vieira/)
-![Static Badge](https://img.shields.io/badge/My_Gmail-grey?style=flat-square&logo=Gmail&logoColor=black&labelColor=00f615&link=mailto:vieira.devops@gmail.com)
+[![My LinkedIn](https://img.shields.io/badge/My_LinkedIn-grey?style=flat-square&logo=comma&logoColor=black&labelColor=00f615)](https://www.linkedin.com/in/lucas-n-vieira/)
+[![My Gmail](https://img.shields.io/badge/My_Gmail-grey?style=flat-square&logo=Gmail&logoColor=black&labelColor=00f615)](mailto:vieira.devops@gmail.com)
 
 ### My status:
 <div>
